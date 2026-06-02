@@ -24,3 +24,8 @@ print(c.chat.completions.create(model="deepseek-v4.1-flash",
 ```
 
 See also: https://littleusedbox.com/pricing
+
+
+---
+
+*Last reviewed: 2026 — see [littleusedbox.com](https://littleusedbox.com) for live pricing.*
